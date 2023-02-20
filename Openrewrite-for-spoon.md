@@ -1,0 +1,1 @@
+Create the concept of the CAST from openrewrite for the spoon AST.
